@@ -1,6 +1,6 @@
-'From Cuis7.11 [latest update: #8442] on 17 December 2026 at 10:01:37 pm'!
+'From Cuis7.11 [latest update: #8442] on 18 December 2026 at 10:26:01 pm'!
 'Description '!
-!provides: 'DyboTheme' '1.0.0'!
+!provides: 'DyboTheme' '1.0.1'!
 
 
 
@@ -13,14 +13,6 @@ dyboCalibratorMinimumExtent
 	^ self dyboConvertToDevicePixels: 700@180! !
 
 !Theme methodsFor: '*DyboTheme' stamp: 'CAP 16/Dec/2026, 7:03:36 pm (UTC)'!
-dyboCircularToolbarButtonSize
-	^ DyboSystem iconToolbarSize + (self dyboConvertToDevicePixels: 8)! !
-
-!Theme methodsFor: '*DyboTheme' stamp: 'CAP 16/Dec/2026, 7:03:36 pm (UTC)'!
-dyboCircularToolbarDropDownHeight
-	^ self dyboConvertToDevicePixels: 15! !
-
-!Theme methodsFor: '*DyboTheme' stamp: 'CAP 16/Dec/2026, 7:03:36 pm (UTC)'!
 dyboCircularToolbarExtent
 	^ self dyboConvertToDevicePixels: 180! !
 
@@ -28,18 +20,6 @@ dyboCircularToolbarExtent
 dyboConvertToDevicePixels: aLogicalMeasure
 	"The measures of Dybo are designed for a standard display, the host screen may be denser, as a Retina display"
 	^ (aLogicalMeasure * DisplayScreen hostOSScaleFactor) rounded! !
-
-!Theme methodsFor: '*DyboTheme' stamp: 'CAP 16/Dec/2026, 7:03:36 pm (UTC)'!
-dyboDocumentToolbarHeight
-	^ DyboSystem miniToolbarSize + (self dyboConvertToDevicePixels: 4)! !
-
-!Theme methodsFor: '*DyboTheme' stamp: 'CAP 16/Dec/2026, 7:03:36 pm (UTC)'!
-dyboDocumentToolbarSeparation
-	^ self dyboConvertToDevicePixels: 2! !
-
-!Theme methodsFor: '*DyboTheme' stamp: 'CAP 16/Dec/2026, 7:03:36 pm (UTC)'!
-dyboExchangeRowSeparation
-	^ self dyboConvertToDevicePixels: 10! !
 
 !Theme methodsFor: '*DyboTheme' stamp: 'hlsf 17/Dec/2026, 8:48:58 pm (UTC)'!
 dyboGapLarge
@@ -53,21 +33,25 @@ dyboGapSmall
 dyboGapTiny
 	^ self dyboConvertToDevicePixels: 5! !
 
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 18/Dec/2026, 9:03:16 pm (UTC)'!
+dyboIconLarge
+	^ self dyboConvertToDevicePixels: 60! !
+
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 18/Dec/2026, 9:23:11 pm (UTC)'!
+dyboIconNormal
+	^ self dyboConvertToDevicePixels: 40! !
+
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 18/Dec/2026, 8:56:53 pm (UTC)'!
+dyboIconSmall
+	^ self dyboConvertToDevicePixels: 32! !
+
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 18/Dec/2026, 8:59:57 pm (UTC)'!
+dyboIconTiny
+	^ self dyboConvertToDevicePixels: 16! !
+
 !Theme methodsFor: '*DyboTheme' stamp: 'hlsf 17/Dec/2026, 8:54:55 pm (UTC)'!
 dyboPaddingLarge
 	^ self dyboConvertToDevicePixels: 20! !
-
-!Theme methodsFor: '*DyboTheme' stamp: 'CAP 16/Dec/2026, 7:03:36 pm (UTC)'!
-dyboPageCounterPadding
-	^ self dyboConvertToDevicePixels: 4@4! !
-
-!Theme methodsFor: '*DyboTheme' stamp: 'CAP 16/Dec/2026, 7:03:36 pm (UTC)'!
-dyboPageCounterWidth
-	^ self dyboConvertToDevicePixels: 12! !
-
-!Theme methodsFor: '*DyboTheme' stamp: 'CAP 16/Dec/2026, 7:03:36 pm (UTC)'!
-dyboPageNavigationIconSize
-	^ self dyboConvertToDevicePixels: 60! !
 
 !Theme methodsFor: '*DyboTheme' stamp: 'hlsf 17/Dec/2026, 8:49:41 pm (UTC)'!
 dyboPointSizeSmall
@@ -88,14 +72,6 @@ dyboPreviewPanePadding
 !Theme methodsFor: '*DyboTheme' stamp: 'CAP 16/Dec/2026, 7:03:36 pm (UTC)'!
 dyboScriptEditorMinimumExtent
 	^ self dyboConvertToDevicePixels: 800@600! !
-
-!Theme methodsFor: '*DyboTheme' stamp: 'CAP 16/Dec/2026, 7:03:36 pm (UTC)'!
-dyboToolbarHeight
-	^ DyboSystem iconToolbarSize + (self dyboConvertToDevicePixels: 4)! !
-
-!Theme methodsFor: '*DyboTheme' stamp: 'CAP 16/Dec/2026, 7:03:36 pm (UTC)'!
-dyboToolbarIconSize
-	^ self dyboConvertToDevicePixels: 32! !
 
 !Theme methodsFor: '*DyboTheme' stamp: 'CAP 16/Dec/2026, 7:03:36 pm (UTC)'!
 dyboWheelLength
