@@ -1,78 +1,78 @@
-'From Cuis7.11 [latest update: #8442] on 19 December 2026 at 11:18:35 am'!
+'From Cuis7.11 [latest update: #8442] on 20 December 2026 at 11:37:16 am'!
 'Description '!
-!provides: 'DyboTheme' '1.0.2'!
+!provides: 'DyboTheme' '1.0.3'!
 
 
 
-!Theme methodsFor: '*DyboTheme' stamp: 'CAP 16/Dec/2026, 7:03:36 pm (UTC)'!
-dyboConvertToDevicePixels: aLogicalMeasure
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
+dyboDeviceToPixels: aLogicalMeasure
 	"The measures of Dybo are designed for a standard display, the host screen may be denser, as a Retina display"
 	^ (aLogicalMeasure * DisplayScreen hostOSScaleFactor) rounded! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 19/Dec/2026, 8:41:50 am (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboExtentStandard
-	^ self dyboConvertToDevicePixels: 800@600! !
+	^ self dyboDeviceToPixels: 800@600! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 19/Dec/2026, 9:02:42 am (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboExtentToDisplay: margin
-	^ (0@0 corner: DisplayScreen actualScreenSize) insetBy: (self dyboConvertToDevicePixels: margin)! !
+	^ (0@0 corner: DisplayScreen actualScreenSize) insetBy: (self dyboDeviceToPixels: margin)! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 17/Dec/2026, 8:48:58 pm (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboGapLarge
-	^ self dyboConvertToDevicePixels: 20! !
+	^ self dyboDeviceToPixels: 20! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 17/Dec/2026, 8:49:26 pm (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboGapSmall
-	^ self dyboConvertToDevicePixels: 8! !
+	^ self dyboDeviceToPixels: 8! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 17/Dec/2026, 8:53:29 pm (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboGapTiny
-	^ self dyboConvertToDevicePixels: 5! !
+	^ self dyboDeviceToPixels: 5! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 18/Dec/2026, 9:03:16 pm (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboIconLarge
-	^ self dyboConvertToDevicePixels: 60! !
+	^ self dyboDeviceToPixels: 60! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 18/Dec/2026, 9:23:11 pm (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboIconNormal
-	^ self dyboConvertToDevicePixels: 40! !
+	^ self dyboDeviceToPixels: 40! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 18/Dec/2026, 8:56:53 pm (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboIconSmall
-	^ self dyboConvertToDevicePixels: 32! !
+	^ self dyboDeviceToPixels: 32! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 18/Dec/2026, 8:59:57 pm (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboIconTiny
-	^ self dyboConvertToDevicePixels: 16! !
+	^ self dyboDeviceToPixels: 16! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 17/Dec/2026, 8:49:41 pm (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboPointSizeSmall
-	^ self dyboConvertToDevicePixels: 9! !
+	^ self dyboDeviceToPixels: 9! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 17/Dec/2026, 8:53:43 pm (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboPointSizeTiny
-	^ self dyboConvertToDevicePixels: 8! !
+	^ self dyboDeviceToPixels: 8! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'CAP 16/Dec/2026, 7:03:36 pm (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboWheelLength
-	^ self dyboConvertToDevicePixels: 120! !
+	^ self dyboDeviceToPixels: 120! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'CAP 16/Dec/2026, 7:03:36 pm (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboWheelThickness
-	^ self dyboConvertToDevicePixels: 24! !
+	^ self dyboDeviceToPixels: 24! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 17/Dec/2026, 8:52:16 pm (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboWidthLarge
-	^ self dyboConvertToDevicePixels: 12! !
+	^ self dyboDeviceToPixels: 12! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 17/Dec/2026, 8:56:29 pm (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboWidthNormal
-	^ self dyboConvertToDevicePixels: 3! !
+	^ self dyboDeviceToPixels: 3! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 17/Dec/2026, 8:51:42 pm (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboWidthSmall
-	^ self dyboConvertToDevicePixels: 2! !
+	^ self dyboDeviceToPixels: 2! !
 
-!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 17/Dec/2026, 8:52:34 pm (UTC)'!
+!Theme methodsFor: '*DyboTheme' stamp: 'hlsf 20/Dec/2026, 10:36:46 am (UTC)'!
 dyboWidthTiny
-	^ self dyboConvertToDevicePixels: 1! !
+	^ self dyboDeviceToPixels: 1! !
